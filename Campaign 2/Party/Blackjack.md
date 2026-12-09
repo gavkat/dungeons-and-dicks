@@ -8,10 +8,9 @@ You are **Jack "Blackjack" Blackwood**, an opportunist, thief, and showman — t
 
 **Core Traits:**
 - A flair for the dramatic: staged car accidents, trap-gauntlet sprints screaming "Jack-Attack!", and tall tales about a "sea girlfriend" who is definitely, totally real.
-- Bears the [[Shard of the Great Devourer]], which beats in time with his heart. Where others rotted, he became a vessel — and when [[X the Hamster|X]] tried to cast *Greater Restoration* on him in [[Session 21]], it **backfired with necrotic damage**, exposing that Blackjack is **willingly** serving as vessel and accepting [[The Great Devourer|his patron]].
+- Bears the [[Shard of the Great Devourer]], which beats in time with his heart. Where others rotted, he became a vessel — when [[X the Hamster|X]] tried to cast *Greater Restoration* on him in [[Session 21]], it **backfired with necrotic damage**, exposing that Blackjack is **willingly** serving as vessel and accepting [[The Great Devourer|his patron]]; in [[Session 22]], the amulet betrayed his whereabouts in a **brilliant flash of crimson light** after [[Icarus]] tried to *Vortex Warp* him to safety.
 - Powers gained beneath the sea: the Fathomless Plunge and spectral tentacles ([[Session 9]]).
-- The [[Sovereign Prophet]] hunts the amulet's thief — him — and [[Icarus]] has been ordered to deliver that thief.
-- Formerly **held hostage** in [[Hartsvale]] by [[Lord Kholodan Ghartovich|Lord Kholodan]] ([[Session 16]]–[[Session 21]]); **rescued concussed** from the castle dungeons by [[X the Hamster|X]] after Kholodan's fall ([[Session 21]]).
+- **Gone — vanished beneath the waves with the [[Sovereign Prophet]] ([[Session 22]]).** Formerly held hostage in [[Hartsvale]] by [[Lord Kholodan Ghartovich|Lord Kholodan]] ([[Session 16]]–[[Session 21]]) and rescued concussed by [[X the Hamster|X]] ([[Session 21]]), he was left unconscious in the party's care in [[Brinewater Bay]] when X departed. Woken on the jetty by the Prophet's roar and broken by the news that [[Vespera]] had been taken into the depths to repent for his hesitation, he begged the party to stop fighting, **willingly took the Prophet's hand**, was called ***"his brother,"*** and vanished beneath a colossal tidal wave.
 
 ## Session History
 
@@ -60,3 +59,10 @@ You are **Jack "Blackjack" Blackwood**, an opportunist, thief, and showman — t
 - **Rescued from [[Hartsvale]]'s dungeons**, concussed and still bearing the pulsing [[Shard of the Great Devourer]], after [[X the Hamster|X]] gnawed through his iron chains.
 - Travelled with the party to [[Brinewater Bay]]. At ***The Codfather*** tavern, X's attempt to cast ***Greater Restoration*** on him **backfired with necrotic damage**, revealing that Blackjack is **willingly acting as the amulet's vessel and accepting [[The Great Devourer|the patron]]**.
 - Later taken by X to rest at ***The Codfather Part II*** while the rest of the party explored the brothel.
+
+### Session 22
+- Left **unconscious** in the party's care in [[Brinewater Bay]] when [[X the Hamster|X]] departed on a cosmic emergency.
+- During the midnight Sahuagin raid, briefly spirited away by [[Icarus]]'s ***Vortex Warp*** — only for his [[Shard of the Great Devourer|amulet]] to betray his whereabouts in a **brilliant flash of crimson light**. Recaptured by the Sahuagin and carried to the jetty.
+- Wrenched from unconsciousness by the [[Sovereign Prophet]]'s thunderous, otherworldly roar — the Prophet having come for **the second half of the [[Sovereign Key]]** and **the Shepherd**.
+- His resolve shattered upon learning his beloved **[[Vespera]]** had been **taken into the depths to repent for his hesitation**. Terrified, he begged his companions to stop fighting, warning them they did not understand what lurked beneath the waves.
+- **Willingly walked toward the Prophet and took his hand**; called ***"his brother"*** by the Prophet, he vanished beneath the waves with the Prophet and his followers in a colossal tidal wave.

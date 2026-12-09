@@ -96,3 +96,7 @@ You are **Rik "The Bone Crusher" Magnus**, a wrestler-warrior fighting to save h
 - Remembered the untranslated tome recovered from the [[Tomb of Tzentak]]; at ***The Codfather***, [[X the Hamster|X]] translated ***[[Mysterious Book|Anatomia Maledicti]]***, confirming [[Marisya]] has **[[The Tethered|'the Tethered' curse]]** and detailing the multi-step cure.
 - At ***Ship Happens***, secured **pure zinc** from the half-orc blacksmith in exchange for **ten gold and a late-night rendezvous with Rik while X watched**, learning it needs **dragonfire or infernal flames** to refine.
 - Visited the brothel ***Catch of the Day*** with [[Icarus]] and [[Wild Fury]]; grew suspicious of the alluring women and **resisted the magical compulsion** when they tried to leave.
+
+### Session 22
+- Having escaped the charms of ***Catch of the Day*** alongside [[Icarus]], went for an **evening swim** in [[Brinewater Bay]] and emerged with a **fresh wound across his leg**, inflicted by something unseen beneath the waves — unknowingly alerting the [[Sovereign Prophet]] to the party's presence the moment he entered the water.
+- Escaped his romantic obligations to **Morga** through emotional manipulation and [[Icarus]]'s magical intervention *(the source does not explicitly state whether Morga is the half-orc blacksmith from [[Session 21]]'s Ship Happens rendezvous)*.

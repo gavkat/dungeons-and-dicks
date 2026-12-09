@@ -10,17 +10,18 @@ A smog-choked coastal port village reached after a three-day drive from [[Hartsv
 Beneath its industrial haze, something is hunting in the bay — and something enchanted lurks in its brothel.
 
 ## Notable Locations
-- **[[Glimmerspark Industries]] Compound** — an industrial complex overshadowing the village and blanketing it in sulfurous smog. An **underwater Glimmerspark pipeline** in the bay was recently **crushed by something huge**.
+- **[[Glimmerspark Industries]] Compound** — a fortified walled industrial complex overshadowing the village and blanketing it in sulfurous smog. An **underwater Glimmerspark pipeline** in the bay was recently **crushed by something huge** ([[Session 21]]), and at dawn after the midnight Sahuagin raid the **[[Mage Guard]]** stood watching over the devastation from behind its fortified walls ([[Session 22]]).
 - ***The Codfather*** — a local tavern where the party regrouped after bluffing past the [[Mage Guard]] checkpoint; here [[X the Hamster|X]]'s *Greater Restoration* on [[Blackjack]] backfired with necrotic damage and X translated ***[[Mysterious Book|Anatomia Maledicti]]***.
 - ***The Codfather Part II*** — an inn or sister establishment where [[X the Hamster|X]] took [[Blackjack]] to rest.
 - ***Old Salty's General Store*** — an unhelpful shop the party bypassed while searching for cure ingredients.
 - ***Ship Happens*** — a smithy run by a **half-orc blacksmith**, who traded **pure zinc** for ten gold and a late-night rendezvous with [[Rik]] (while [[X the Hamster|X]] watched), noted that refining it requires **dragonfire or infernal flames**, and revealed the crushed underwater Glimmerspark pipeline.
-- ***Kelp Yourself*** — a local shop where the party learned that **grave-lotus petals** only grow in the **Feywild**.
-- ***Catch of the Day*** — a brothel staffed by **alluring women**. When [[Rik]], [[Icarus]], and [[Wild Fury]] grew suspicious and tried to leave, they triggered a **magical compulsion** — Rik and Icarus resisted, while Wild Fury succumbed completely.
+- ***Kelp Yourself*** — a local shop where the party learned that **grave-lotus petals** only grow in the **Feywild** ([[Session 21]]), and where [[Thrumlin]] directed them to return when it opens the following day to acquire something to conceal their approach ([[Session 22]]).
+- ***Catch of the Day*** — a brothel staffed by **alluring women**. When [[Rik]], [[Icarus]], and [[Wild Fury]] grew suspicious and tried to leave, they triggered a **magical compulsion** — Rik and Icarus resisted, while Wild Fury succumbed completely ([[Session 21]]). In [[Session 22]], Wild Fury's beloved Water Genasi **[[Destiny]]** there was revealed to be a **hungry succubus**.
+- **The Docks & Jetty** — frequented by dockside thugs (**Odo and Krag**) and local fisherwoman [[Thrumlin]]; the site of the [[Sovereign Prophet]]'s confrontation with the party before a colossal tidal wave engulfed the jetty ([[Session 22]]).
 
 ## Rumors & Mysteries
-- **Ships crushed in dead-calm waters** and **fish pulled up completely hollowed out** — paired with the **crushed underwater Glimmerspark pipeline**, pointing to something huge beneath the bay.
-- **The enchantment at *Catch of the Day*** — the alluring women triggered a magical compulsion when the party tried to leave, leaving [[Wild Fury]] completely enthralled.
+- **What lurks beneath the bay** — local rumors of **ships crushed in dead-calm waters**, **fish pulled up completely hollowed out**, and a **crushed underwater Glimmerspark pipeline** ([[Session 21]]) were joined in [[Session 22]] by [[Thrumlin]]'s account of **disappearing wildlife**, **unnatural tremors**, and her warning about *what the deep devours* — before something unseen wounded [[Rik]] during a swim and **dozens of Sahuagin** dragged **forty townsfolk** to the **waking trench** in the name of [[Sha'Argan]].
+- **The enchantment at *Catch of the Day*** — at least one of its alluring women, **[[Destiny]]**, turned out to be a **hungry succubus** posing as a Water Genasi ([[Session 22]]).
 
 ## Session History
 
@@ -29,3 +30,10 @@ Beneath its industrial haze, something is hunting in the bay — and something e
 - At ***The Codfather***, X's *Greater Restoration* exposed [[Blackjack]] as a **willing vessel** of the [[Shard of the Great Devourer]], and X translated [[Rik]]'s tome ***[[Mysterious Book|Anatomia Maledicti]]*** to uncover the cure for [[Marisya]]'s [[The Tethered|'Tethered']] curse.
 - Exploring the port amid rumors of **crushed ships** and **hollowed-out fish**, the party bypassed *Old Salty's General Store*, acquired **pure zinc** and news of a **crushed underwater [[Glimmerspark Industries|Glimmerspark]] pipeline** from the half-orc blacksmith at ***Ship Happens***, and learned at ***Kelp Yourself*** that **grave-lotus petals** grow only in the **Feywild**.
 - Split for the night: X took Blackjack to rest at ***The Codfather Part II***, while [[Rik]], [[Icarus]], and [[Wild Fury]] visited ***Catch of the Day*** — where a **magical compulsion** caught Wild Fury completely as they tried to leave.
+
+### Session 22
+- [[X the Hamster|X]] departed on a cosmic emergency, leaving an unconscious [[Blackjack]] with the party; dwarven fisherwoman [[Thrumlin]] drove off dockside thugs **Odo and Krag**, spoke of [[Glimmerspark Industries|Glimmerspark]]'s corruption, disappearing wildlife, and unnatural tremors, offered her boat, and pointed them back to ***Kelp Yourself***.
+- [[Rik]] went for an evening swim and emerged with a fresh leg wound inflicted by something unseen beneath the waves — unknowingly alerting the [[Sovereign Prophet]] to the party's presence.
+- Near midnight, [[Wild Fury]] escaped the succubus **[[Destiny]]** at ***Catch of the Day*** just as alarm bells erupted and **dozens of Sahuagin** poured from the waters, dragging screaming townsfolk — including shopkeeper **Wick Ironfinger** — toward the sea.
+- At the far end of the jetty, the [[Sovereign Prophet]] (backed by [[Skum]]) declared **forty innocent souls** offered to the waking trench in the name of [[Sha'Argan]], reclaimed a willing [[Blackjack]], and summoned a **colossal tidal wave** that engulfed the jetty.
+- At dawn, **forty townsfolk were missing**, and behind the fortified walls of the **[[Glimmerspark Industries]] compound** overlooking the devastation, the **[[Mage Guard]]** watched on.

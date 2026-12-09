@@ -70,6 +70,7 @@ The full cast, places, factions, and lore are indexed on the **[Lost Mine of Pha
 | | | 19 | [Do You Hear the People Sing?](Campaign%202/Sessions/Session%2019.md) |
 | | | 20 | [Twilight](Campaign%202/Sessions/Session%2020.md) |
 | | | 21 | [There's something fishy in Brinewater Bay](Campaign%202/Sessions/Session%2021.md) |
+| | | 22 | [Catch of the day](Campaign%202/Sessions/Session%2022.md) |
 
 ### The Party
 
@@ -79,9 +80,9 @@ Companions: [Gearsley](Campaign%202/NPCs/Gearsley.md) · [Dave](Shared/Dave.md) 
 
 ### NPCs
 
-**Antagonists:** [The Sovereign Prophet](Campaign%202/NPCs/Sovereign%20Prophet.md) · [Sha'Argan](Campaign%202/NPCs/Sha'Argan.md) · [The Ashen Figure](Campaign%202/NPCs/The%20Ashen%20Figure.md) · [Baba Yaga](Campaign%202/NPCs/Baba%20Yaga.md) · [The Traveler](Campaign%202/NPCs/The%20Traveler.md) · [The Devil in the Ice](Campaign%202/NPCs/The%20Devil%20in%20the%20Ice.md) · [Yeti-Tykes](Campaign%202/NPCs/Yeti-Tykes.md) · [Gnoll Enforcers](Campaign%202/NPCs/Gnoll%20Enforcers.md) · [Skum](Campaign%202/NPCs/Skum.md) · [Tlincalli](Campaign%202/NPCs/Tlincalli.md) · [Ouraeus](Campaign%202/NPCs/Ouraeus.md) · [Tzentak](Campaign%202/NPCs/Tzentak.md) · [Agatha the Hag](Shared/Agatha%20the%20Hag.md) · [Ice Golems](Campaign%202/NPCs/Ice%20Golems.md)
+**Antagonists:** [The Sovereign Prophet](Campaign%202/NPCs/Sovereign%20Prophet.md) · [Sha'Argan](Campaign%202/NPCs/Sha'Argan.md) · [The Ashen Figure](Campaign%202/NPCs/The%20Ashen%20Figure.md) · [Baba Yaga](Campaign%202/NPCs/Baba%20Yaga.md) · [The Traveler](Campaign%202/NPCs/The%20Traveler.md) · [The Devil in the Ice](Campaign%202/NPCs/The%20Devil%20in%20the%20Ice.md) · [Yeti-Tykes](Campaign%202/NPCs/Yeti-Tykes.md) · [Gnoll Enforcers](Campaign%202/NPCs/Gnoll%20Enforcers.md) · [Skum](Campaign%202/NPCs/Skum.md) · [Destiny](Campaign%202/NPCs/Destiny.md) · [Tlincalli](Campaign%202/NPCs/Tlincalli.md) · [Ouraeus](Campaign%202/NPCs/Ouraeus.md) · [Tzentak](Campaign%202/NPCs/Tzentak.md) · [Agatha the Hag](Shared/Agatha%20the%20Hag.md) · [Ice Golems](Campaign%202/NPCs/Ice%20Golems.md)
 
-**Allies & contacts:** [Koa](Campaign%202/NPCs/Koa.md) · [Halia](Shared/Halia.md) · [Glenn](Shared/Glenn.md) · [Vespera](Campaign%202/NPCs/Vespera.md) · [Kaelen](Campaign%202/NPCs/Kaelen.md) · [Marisya](Campaign%202/NPCs/Marisya.md) · [Ricky Jr.](Campaign%202/NPCs/Ricky%20Jr.md) · [Vlad](Campaign%202/NPCs/Vlad.md) · [Garvin](Campaign%202/NPCs/Garvin.md)
+**Allies & contacts:** [Koa](Campaign%202/NPCs/Koa.md) · [Halia](Shared/Halia.md) · [Glenn](Shared/Glenn.md) · [Vespera](Campaign%202/NPCs/Vespera.md) · [Kaelen](Campaign%202/NPCs/Kaelen.md) · [Marisya](Campaign%202/NPCs/Marisya.md) · [Ricky Jr.](Campaign%202/NPCs/Ricky%20Jr.md) · [Vlad](Campaign%202/NPCs/Vlad.md) · [Garvin](Campaign%202/NPCs/Garvin.md) · [Thrumlin](Campaign%202/NPCs/Thrumlin.md)
 
 **Hartsvale:** [Lord Kholodan Ghartovich](Campaign%202/NPCs/Lord%20Kholodan%20Ghartovich.md) · [Princess Zaria (the Baba Yaga)](Campaign%202/NPCs/Princess%20Zaria.md) · [The White Claw / Wild Fury II (Wild Fury's father)](Campaign%202/NPCs/The%20White%20Claw%20%28Champion%29.md) · [The Krug Gladiators](Campaign%202/NPCs/Krug%20Gladiators.md) · [Kenky](Campaign%202/NPCs/Kenky.md) · [Reginald](Campaign%202/NPCs/Reginald.md)
 
@@ -99,7 +100,7 @@ Companions: [Gearsley](Campaign%202/NPCs/Gearsley.md) · [Dave](Shared/Dave.md) 
 
 ### Lore & Items
 
-[The Tethered](Campaign%202/Lore/The%20Tethered.md) · [Vox of the Dark Six](Campaign%202/Lore/Vox%20of%20the%20Dark%20Six.md) · [The White Fury](Campaign%202/Lore/The%20White%20Fury.md) · [Draconic Containment Accord](Campaign%202/Lore/Draconic%20Containment%20Accord.md) · [Shard of the Great Devourer](Campaign%202/Items/Shard%20of%20the%20Great%20Devourer.md) · [Sending Phone](Campaign%202/Items/Sending%20Phone.md) · [Flame Tongue Whip](Campaign%202/Items/Flame%20Tongue%20Whip.md) · [Ring of the Rotten](Campaign%202/Items/Ring%20of%20the%20Rotten.md) · [Wand of Secrets](Campaign%202/Items/Wand%20of%20Secrets.md) · [Immovable Rod](Campaign%202/Items/Immovable%20Rod.md) · [Mysterious Book / Anatomia Maledicti](Campaign%202/Items/Mysterious%20Book.md) · [Elven Lute](Campaign%202/Items/Elven%20Lute.md) · [Arcane Dampener Collar](Campaign%202/Items/Arcane%20Dampener%20Collar.md) · [Wyrmreaver Gauntlets](Campaign%202/Items/Wyrmreaver%20Gauntlets.md) · [Wand of Wonder](Campaign%202/Items/Wand%20of%20Wonder.md) · [Thoughts & Prayers](Campaign%202/Items/Thoughts%20%26%20Prayers.md) · [Dragon Saver](Campaign%202/Items/Dragon%20Saver.md)
+[The Tethered](Campaign%202/Lore/The%20Tethered.md) · [Vox of the Dark Six](Campaign%202/Lore/Vox%20of%20the%20Dark%20Six.md) · [The White Fury](Campaign%202/Lore/The%20White%20Fury.md) · [Draconic Containment Accord](Campaign%202/Lore/Draconic%20Containment%20Accord.md) · [Shard of the Great Devourer](Campaign%202/Items/Shard%20of%20the%20Great%20Devourer.md) · [Sending Phone](Campaign%202/Items/Sending%20Phone.md) · [Flame Tongue Whip](Campaign%202/Items/Flame%20Tongue%20Whip.md) · [Ring of the Rotten](Campaign%202/Items/Ring%20of%20the%20Rotten.md) · [Wand of Secrets](Campaign%202/Items/Wand%20of%20Secrets.md) · [Immovable Rod](Campaign%202/Items/Immovable%20Rod.md) · [Mysterious Book / Anatomia Maledicti](Campaign%202/Items/Mysterious%20Book.md) · [Elven Lute](Campaign%202/Items/Elven%20Lute.md) · [Arcane Dampener Collar](Campaign%202/Items/Arcane%20Dampener%20Collar.md) · [Wyrmreaver Gauntlets](Campaign%202/Items/Wyrmreaver%20Gauntlets.md) · [Wand of Wonder](Campaign%202/Items/Wand%20of%20Wonder.md) · [Thoughts & Prayers](Campaign%202/Items/Thoughts%20%26%20Prayers.md) · [Dragon Saver](Campaign%202/Items/Dragon%20Saver.md) · [Sovereign Key](Campaign%202/Items/Sovereign%20Key.md)
 
 ---
 

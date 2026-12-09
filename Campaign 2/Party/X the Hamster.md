@@ -12,6 +12,7 @@
 - Regards Icarus as his **"magnum opus"**.
 - Spells and abilities seen: *Disguise Self*, *Invisibility*, *Greater Restoration*, translating ***[[Mysterious Book|Anatomia Maledicti]]***, and gnawing cleanly through iron dungeon chains ([[Session 21]]).
 - **His home village was obliterated** — the [[Baba Yaga]]'s fear-vision showed it in **burning ruins** echoing with the **psionic shrieks of Mind Flayers**.
+- **Currently away ([[Session 22]]):** departed from [[Brinewater Bay]] on a *"rather massive, throbbing cosmic emergency,"* leaving an unconscious [[Blackjack]] in the party's care.
 
 > **Why a half-orc?** The apparition X saw was a **pink-haired half-orc sorcerer** — an echo of Icarus as he was on the astral plane in [[Session 18]], when he still wore his half-orc body and heard "fly, boy, fly." Icarus has been a **pink-haired human** since [[Session 19]].
 
@@ -30,3 +31,6 @@
 - At ***The Codfather***, cast ***Greater Restoration*** on [[Blackjack]] — only for it to **backfire with necrotic damage**, revealing Blackjack is **willingly** acting as the [[Shard of the Great Devourer]]'s vessel and accepting [[The Great Devourer|the patron]].
 - **Translated [[Rik]]'s tome, *[[Mysterious Book|Anatomia Maledicti]]***, uncovering the full cure ritual for [[Marisya]]'s [[The Tethered|'Tethered']] curse.
 - Watched during Rik's late-night rendezvous with the half-orc blacksmith at ***Ship Happens*** to secure **pure zinc**, then took [[Blackjack]] to rest at ***The Codfather Part II***.
+
+### Session 22
+- **Departed** from [[Brinewater Bay]] on a *"rather massive, throbbing cosmic emergency,"* leaving an unconscious [[Blackjack]] in the party's care.
