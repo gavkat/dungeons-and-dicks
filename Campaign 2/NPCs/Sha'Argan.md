@@ -15,3 +15,6 @@ The instrument of the Devourer's hunger at sea. Whether Sha'Argan *is* the Devou
 
 ### Session 6
 - Its tentacles destroyed the party's raft; swallowed the party whole — who awoke alive on the shores of [[Anauroch]].
+
+### Session 22
+- During the midnight Sahuagin raid on [[Brinewater Bay]], the [[Sovereign Prophet]] declared that **forty innocent souls** were offered to the **waking trench** in the name of Sha'Argan *(spelled "Sha'Argon" in the session recap)*.

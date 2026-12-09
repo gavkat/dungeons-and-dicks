@@ -8,7 +8,7 @@ You are **Lord Icarus Valerius Corvus III**, a flamboyant noble sorcerer on a "r
 
 **Core Traits:**
 - Wild Magic sorcerer: surges have reincarnated him, turned him into a potted plant (twice — the second time seconds after half-incinerating [[Lord Kholodan Ghartovich|Lord Kholodan]], [[Session 20]]), and blasted the party with apocalyptic visions.
-- Spells seen: Minor Illusion, Hold Person, Polymorph, Fireball, high-voltage lightning, Vortex Warp ([[Session 21]]) — and, in [[Session 20]], a **Stormwing Strike** of blue lightning, a **teleport**, a **pterodactyl** polymorph, and the **critical conflagration** that melted the [[Baba Yaga]].
+- Spells seen: Minor Illusion, Hold Person, Polymorph (including **pterodactyl** and **Quetzalcoatlus**, [[Session 20]], [[Session 22]]), Fireball, high-voltage lightning, Vortex Warp ([[Session 21]], [[Session 22]]) — and, in [[Session 20]], a **Stormwing Strike** of blue lightning, a **teleport**, and the **critical conflagration** that melted the [[Baba Yaga]].
 - **Has a fan:** **[[X the Hamster|X]]**, a giant space hamster and erotic graphic novelist, crossed from the Astral Plane to find him as his muse — carrying an **IOU signed by Icarus** ([[Session 20]]).
 - Has died **twice** ([[Session 1]], [[Session 7]]) and come back both times — and was **killed a third time** by [[Vraxis]] in [[Session 18]], his heart stopped by lightning and his body thrown into an abyss — and came back **again** ([[Session 19]]): pulled out of a black void of **five taloned silhouettes** by **a familiar voice** that joked **saving an immortal god was getting embarrassing**.
 - **Currently a pink-haired human** ([[Session 19]]): his half-orc corpse **split into golden ash** and he stepped out of it. A **sneeze** of **sparking blue lightning** can temporarily shift him into an **avian Stormwing form**.
@@ -19,7 +19,7 @@ You are **Lord Icarus Valerius Corvus III**, a flamboyant noble sorcerer on a "r
 - **Something is watching his chaos.** [[Vraxis]] warned him of his **hubris and chaotic nature** ([[Session 14]]); [[The Cloaked Figure|a cloaked figure]] on the **astral plane** warned him of his **reckless chaos** and told him ***"Fly, boy. Fly."*** ([[Session 18]]).
 
 **Burdens:**
-- The [[Sovereign Prophet]]'s ultimatum ([[Session 6]]): one lunar cycle to deliver the amulet thief — unknowingly his own friend [[Blackjack]] — or his debt stands.
+- The [[Sovereign Prophet]]'s ultimatum ([[Session 6]]): one lunar cycle to deliver the amulet thief — unknowingly his own friend [[Blackjack]]. **Overtaken in [[Session 22]]:** the Prophet tracked the party to [[Brinewater Bay]], greeted Icarus as *"Lord Corvis,"* and took Blackjack himself beneath the waves.
 - Family expectations, delivered via a restricted [[Sending Phone]] from his father.
 
 ## Session History
@@ -108,3 +108,9 @@ You are **Lord Icarus Valerius Corvus III**, a flamboyant noble sorcerer on a "r
 - Helped hijack [[Garvin]]'s transport convoy out of [[Hartsvale]]: once [[X the Hamster|X]]'s *Disguise Self* illusion as Gradley faded and X turned Garvin invisible, Icarus cast ***Vortex Warp*** to teleport Garvin **ninety feet out of the moving cab into the snow**, leaving **blood splatters beneath the wheel** moments later.
 - Left **exhausted** by the grueling three-day drive to [[Brinewater Bay]] (depicted in the session art happily driving alongside X with Polly on his shoulder).
 - Visited the brothel ***Catch of the Day*** with [[Rik]] and [[Wild Fury]]; grew suspicious of the alluring women and **resisted the magical compulsion** triggered when they tried to leave.
+
+### Session 22
+- Having escaped the charms of ***Catch of the Day*** alongside [[Rik]], helped Rik escape his romantic obligations to **Morga** through magical intervention.
+- During the midnight Sahuagin raid on [[Brinewater Bay]], desperately attempted to rescue the unconscious [[Blackjack]]: pushed past **[[Skum]]'s relentless Counterspells** to land a ***Vortex Warp*** that briefly spirited Blackjack away, only for Blackjack's [[Shard of the Great Devourer|amulet]] to betray his whereabouts in a **brilliant flash of crimson light**.
+- Pinned down by Sahuagin and transported to the jetty; attempted a desperate escape in the form of a **Quetzalcoatlus**, only to be brought crashing down by Sahuagin spears.
+- Greeted at the far end of the jetty by the [[Sovereign Prophet]] as ***"Lord Corvis,"*** and watched as Blackjack willingly took the Prophet's hand and vanished beneath a colossal tidal wave.

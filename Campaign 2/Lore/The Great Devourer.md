@@ -33,3 +33,6 @@ Its seat in the pantheon is now formal: **"The Devourer"** is one of the six tit
 
 ### Session 21
 - At [[Brinewater Bay]]'s *The Codfather*, [[X the Hamster|X]]'s attempt to cast *Greater Restoration* on [[Blackjack]] **backfired with necrotic damage**, revealing that Blackjack is **willingly acting as the [[Shard of the Great Devourer]]'s vessel and accepting the patron**.
+
+### Session 22
+- Though not named directly in the recap, its instruments moved in force at [[Brinewater Bay]]: [[Thrumlin]] warned that *it is not what the deep holds that should frighten them, but what the deep devours*; **forty townsfolk** were offered to the **waking trench** in the name of [[Sha'Argan]]; and the [[Sovereign Prophet]] claimed the **Shepherd** ([[Blackjack]]), calling him *"his brother"* before vanishing beneath a colossal tidal wave.

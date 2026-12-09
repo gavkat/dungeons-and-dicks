@@ -42,3 +42,6 @@ Loyal retainer and de-facto fifth party member. His ability to bring [[Icarus]] 
 
 ### Session 21
 - Remembered by [[Icarus]] when [[Polly]] gifted him a **Boar's Hide Chwinga Charm** — triggering a memory of Gearsley teaching him about the resilience of boar hide. (Gearsley himself is not otherwise mentioned in the recap.)
+
+### Session 22
+- **Tirelessly fought to save innocent lives** in [[Brinewater Bay]] as dozens of Sahuagin poured from the sea during the midnight raid.
