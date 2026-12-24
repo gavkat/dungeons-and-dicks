@@ -10,17 +10,18 @@ A smog-choked coastal port village reached after a three-day drive from [[Hartsv
 Beneath its industrial haze, something is hunting in the bay — and something enchanted lurks in its brothel.
 
 ## Notable Locations
-- **[[Glimmerspark Industries]] Compound** — a fortified walled industrial complex overshadowing the village and blanketing it in sulfurous smog. An **underwater Glimmerspark pipeline** in the bay was recently **crushed by something huge** ([[Session 21]]), and at dawn after the midnight Sahuagin raid the **[[Mage Guard]]** stood watching over the devastation from behind its fortified walls ([[Session 22]]).
+- **[[Glimmerspark Compound|Glimmerspark Industries Compound]]** — a fortified walled industrial complex overshadowing the village and blanketing it in sulfurous smog. An **underwater Glimmerspark pipeline** in the bay was recently **crushed by something huge** ([[Session 21]]), and at dawn after the midnight Sahuagin raid the **[[Mage Guard]]** stood watching over the devastation from behind its fortified walls ([[Session 22]]). Infiltrated by the party in [[Session 23]].
 - ***The Codfather*** — a local tavern where the party regrouped after bluffing past the [[Mage Guard]] checkpoint; here [[X the Hamster|X]]'s *Greater Restoration* on [[Blackjack]] backfired with necrotic damage and X translated ***[[Mysterious Book|Anatomia Maledicti]]***.
-- ***The Codfather Part II*** — an inn or sister establishment where [[X the Hamster|X]] took [[Blackjack]] to rest.
+- ***The Codfather Part II*** — an inn or sister establishment where [[X the Hamster|X]] took [[Blackjack]] to rest ([[Session 21]]), and where the party retreated after losing him ([[Session 23]]).
 - ***Old Salty's General Store*** — an unhelpful shop the party bypassed while searching for cure ingredients.
 - ***Ship Happens*** — a smithy run by a **half-orc blacksmith**, who traded **pure zinc** for ten gold and a late-night rendezvous with [[Rik]] (while [[X the Hamster|X]] watched), noted that refining it requires **dragonfire or infernal flames**, and revealed the crushed underwater Glimmerspark pipeline.
-- ***Kelp Yourself*** — a local shop where the party learned that **grave-lotus petals** only grow in the **Feywild** ([[Session 21]]), and where [[Thrumlin]] directed them to return when it opens the following day to acquire something to conceal their approach ([[Session 22]]).
+- ***Kelp Yourself*** — a local shop where the party learned that **grave-lotus petals** only grow in the **Feywild** ([[Session 21]]), and where [[Thrumlin]] directed them to return when it opens the following day to acquire something to conceal their approach ([[Session 22]]). Its **elderly proprietor** traded them **[[Squid Pro Quo]]** ([[Session 23]]).
 - ***Catch of the Day*** — a brothel staffed by **alluring women**. When [[Rik]], [[Icarus]], and [[Wild Fury]] grew suspicious and tried to leave, they triggered a **magical compulsion** — Rik and Icarus resisted, while Wild Fury succumbed completely ([[Session 21]]). In [[Session 22]], Wild Fury's beloved Water Genasi **[[Destiny]]** there was revealed to be a **hungry succubus**.
 - **The Docks & Jetty** — frequented by dockside thugs (**Odo and Krag**) and local fisherwoman [[Thrumlin]]; the site of the [[Sovereign Prophet]]'s confrontation with the party before a colossal tidal wave engulfed the jetty ([[Session 22]]).
 
 ## Rumors & Mysteries
 - **What lurks beneath the bay** — local rumors of **ships crushed in dead-calm waters**, **fish pulled up completely hollowed out**, and a **crushed underwater Glimmerspark pipeline** ([[Session 21]]) were joined in [[Session 22]] by [[Thrumlin]]'s account of **disappearing wildlife**, **unnatural tremors**, and her warning about *what the deep devours* — before something unseen wounded [[Rik]] during a swim and **dozens of Sahuagin** dragged **forty townsfolk** to the **waking trench** in the name of [[Sha'Argan]].
+- **The tremor and the bell** — as the party rested after the raid, a **violent subterranean tremor** was followed by a **bell tolling from within the [[Glimmerspark Compound|compound]]** ([[Session 23]]).
 - **The enchantment at *Catch of the Day*** — at least one of its alluring women, **[[Destiny]]**, turned out to be a **hungry succubus** posing as a Water Genasi ([[Session 22]]).
 
 ## Session History
@@ -37,3 +38,7 @@ Beneath its industrial haze, something is hunting in the bay — and something e
 - Near midnight, [[Wild Fury]] escaped the succubus **[[Destiny]]** at ***Catch of the Day*** just as alarm bells erupted and **dozens of Sahuagin** poured from the waters, dragging screaming townsfolk — including shopkeeper **Wick Ironfinger** — toward the sea.
 - At the far end of the jetty, the [[Sovereign Prophet]] (backed by [[Skum]]) declared **forty innocent souls** offered to the waking trench in the name of [[Sha'Argan]], reclaimed a willing [[Blackjack]], and summoned a **colossal tidal wave** that engulfed the jetty.
 - At dawn, **forty townsfolk were missing**, and behind the fortified walls of the **[[Glimmerspark Industries]] compound** overlooking the devastation, the **[[Mage Guard]]** watched on.
+
+### Session 23
+- The **harbour burned** and grieving townsfolk cried out through the morning fog while [[Glimmerspark Industries|Glimmerspark]]'s golden lights shone on. The party retreated to ***The Codfather Part II***, their rest disturbed by the tremor and the bell, and were reunited with [[X the Hamster|X]] in the morning.
+- At ***Kelp Yourself***, traded a fib about watered-down beer, some advertising, and several saliva-soaked handshakes for **[[Squid Pro Quo]]**, then spent the afternoon scouting the **[[Glimmerspark Compound]]** by air, land, and water before slipping in after dark.

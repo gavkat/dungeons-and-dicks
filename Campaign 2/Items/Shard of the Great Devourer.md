@@ -20,3 +20,6 @@ The [[Sovereign Prophet]] demanded the thief be delivered to him — giving [[Ic
 ### Session 22
 - During the midnight Sahuagin raid on [[Brinewater Bay]], when [[Icarus]] briefly spirited an unconscious [[Blackjack]] away with ***Vortex Warp***, the amulet **betrayed Blackjack's whereabouts in a brilliant flash of crimson light**, allowing the Sahuagin to recapture him and haul him to the jetty.
 - On the jetty, the [[Sovereign Prophet]] declared he had come for **the second half of the [[Sovereign Key]]** and **the Shepherd** *(whether the Shard is that second half or something distinct is unstated)*; Blackjack willingly took the Prophet's hand and vanished beneath the waves.
+
+### Session 23
+- Its **pale glow slowly faded into the depths** as the waters of [[Brinewater Bay]] closed over [[Blackjack]].

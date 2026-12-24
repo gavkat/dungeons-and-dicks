@@ -6,7 +6,7 @@
 [[Icarus]]'s impeccable butler and driver of the "Aurora Sovereign." Unflappable, surprisingly lethal, and hiding something — he *revived a dead man*. Revealed in [[Session 15]] to be a **warforged**, when [[Hartsvale]]'s Orc guards barred him from the city. His twin pistols are named **[[Thoughts & Prayers|"Thoughts" and "Prayers"]]** ([[Session 18]]).
 
 ## Role in Campaign
-Loyal retainer and de-facto fifth party member. His ability to bring [[Icarus]] back from death ([[Session 1]]) has never been explained.
+Loyal retainer and de-facto fifth party member. His ability to bring [[Icarus]] back from death ([[Session 1]]) has never been explained. In [[Session 23]], asking [[Icarus]] about friendship earned him a reminder that he was **merely paid help** — and **a single tear of oil**.
 
 ## Session History
 
@@ -45,3 +45,7 @@ Loyal retainer and de-facto fifth party member. His ability to bring [[Icarus]] 
 
 ### Session 22
 - **Tirelessly fought to save innocent lives** in [[Brinewater Bay]] as dozens of Sahuagin poured from the sea during the midnight raid.
+
+### Session 23
+- Seemingly **troubled by [[Blackjack]]'s betrayal**, questioned [[Icarus]] about the nature of friendship in the ruins of [[Brinewater Bay]]. Reminded that he was merely paid help, he shed **a single tear of oil** down his metallic cheek.
+- Mere hours later, in the [[Glimmerspark Compound]]'s power plant, **drew his firearm on the kneeling junior technician** who had survived [[X the Hamster|X]]'s *Cloud of Daggers* and bellowed: ***"SIT THE FUCK DOWN!"***

@@ -100,3 +100,6 @@ You are **Rik "The Bone Crusher" Magnus**, a wrestler-warrior fighting to save h
 ### Session 22
 - Having escaped the charms of ***Catch of the Day*** alongside [[Icarus]], went for an **evening swim** in [[Brinewater Bay]] and emerged with a **fresh wound across his leg**, inflicted by something unseen beneath the waves — unknowingly alerting the [[Sovereign Prophet]] to the party's presence the moment he entered the water.
 - Escaped his romantic obligations to **Morga** through emotional manipulation and [[Icarus]]'s magical intervention *(the source does not explicitly state whether Morga is the half-orc blacksmith from [[Session 21]]'s Ship Happens rendezvous)*.
+
+### Session 23
+- With the party, acquired **[[Squid Pro Quo]]** at *Kelp Yourself* and infiltrated the **[[Glimmerspark Compound]]** disguised as a company diver.

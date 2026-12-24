@@ -6,7 +6,7 @@
 Once a sea-elf prince named **Valyrian** — brother to [[Kaelen]] and [[Vespera]] — twisted into the herald of [[The Great Devourer]] by one of its amulets. Speaks with a powerful, disembodied voice; commands sahuagin and the monster [[Sha'Argan]].
 
 ## Role in Campaign
-The campaign's central antagonist so far. Collects sacrifices for the Devourer, consumed [[Captain Siren Shellsword]] for failing his quota, and gave [[Icarus]] one lunar cycle to deliver the thief of the [[Shard of the Great Devourer]] — [[Blackjack]], the Shepherd and his own counterpart. In [[Session 22]], he tracked the party to [[Brinewater Bay]] the moment [[Rik]] entered its waters, came in person for **the second half of the [[Sovereign Key]]** and **the Shepherd**, revealed he had taken his own sister [[Vespera]] into the depths to repent for Blackjack's hesitation, called Blackjack ***"his brother,"*** and **vanished beneath a colossal tidal wave with Blackjack**.
+The campaign's central antagonist so far. Collects sacrifices for the Devourer, consumed [[Captain Siren Shellsword]] for failing his quota, and gave [[Icarus]] one lunar cycle to deliver the thief of the [[Shard of the Great Devourer]] — [[Blackjack]], the Shepherd and his own counterpart. In [[Session 22]], he tracked the party to [[Brinewater Bay]] the moment [[Rik]] entered its waters, came in person for **the second half of the [[Sovereign Key]]** and **the Shepherd**, revealed that his own sister [[Vespera]] had been taken into the depths to repent for Blackjack's hesitation, called Blackjack ***"his brother,"*** and **vanished beneath a colossal tidal wave with Blackjack**.
 
 ## Session History
 
