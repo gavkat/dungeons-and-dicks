@@ -66,3 +66,6 @@ You are **Jack "Blackjack" Blackwood**, an opportunist, thief, and showman — t
 - Wrenched from unconsciousness by the [[Sovereign Prophet]]'s thunderous, otherworldly roar — the Prophet having come for **the second half of the [[Sovereign Key]]** and **the Shepherd**.
 - His resolve shattered upon learning his beloved **[[Vespera]]** had been **taken into the depths to repent for his hesitation**. Terrified, he begged his companions to stop fighting, warning them they did not understand what lurked beneath the waves.
 - **Willingly walked toward the Prophet and took his hand**; called ***"his brother"*** by the Prophet, he vanished beneath the waves with the Prophet and his followers in a colossal tidal wave.
+
+### Session 23
+- The waters of [[Brinewater Bay]] closed over his head, and the **pale glow of his [[Shard of the Great Devourer|amulet]]** slowly faded into the depths. His **betrayal** seemed to trouble [[Gearsley]], who was moved to ask [[Icarus]] about the nature of friendship.

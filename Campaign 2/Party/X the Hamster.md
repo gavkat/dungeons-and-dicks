@@ -10,9 +10,10 @@
 - Came from the **Astral Plane**, where — the day before the battle — he spotted the **radiant apparition** of [[Icarus]], caught the lingering command *"fly, boy, fly"* (the words [[The Cloaked Figure|the cloaked figure]] gave Icarus there in [[Session 18]]), and set course for **Faerûn** to find **his mysterious muse**.
 - Carries an **IOU signed by [[Icarus]]**, found drifting in wildspace. What Icarus owes, and to whom, is not stated.
 - Regards Icarus as his **"magnum opus"**.
-- Spells and abilities seen: *Disguise Self*, *Invisibility*, *Greater Restoration*, translating ***[[Mysterious Book|Anatomia Maledicti]]***, and gnawing cleanly through iron dungeon chains ([[Session 21]]).
+- Spells and abilities seen: *Disguise Self*, *Invisibility*, *Greater Restoration*, translating ***[[Mysterious Book|Anatomia Maledicti]]***, gnawing cleanly through iron dungeon chains ([[Session 21]]), and a lethal *Cloud of Daggers* ([[Session 23]]).
+- Owns an **Orrery** he uses for translation, and has a **Space Raccoon** friend ([[Session 23]]).
 - **His home village was obliterated** — the [[Baba Yaga]]'s fear-vision showed it in **burning ruins** echoing with the **psionic shrieks of Mind Flayers**.
-- **Currently away ([[Session 22]]):** departed from [[Brinewater Bay]] on a *"rather massive, throbbing cosmic emergency,"* leaving an unconscious [[Blackjack]] in the party's care.
+- **Back with the party ([[Session 23]]):** left [[Brinewater Bay]] on a *"rather massive, throbbing cosmic emergency,"* leaving an unconscious [[Blackjack]] in the party's care ([[Session 22]]), and returned the morning after Blackjack was lost.
 
 > **Why a half-orc?** The apparition X saw was a **pink-haired half-orc sorcerer** — an echo of Icarus as he was on the astral plane in [[Session 18]], when he still wore his half-orc body and heard "fly, boy, fly." Icarus has been a **pink-haired human** since [[Session 19]].
 
@@ -34,3 +35,8 @@
 
 ### Session 22
 - **Departed** from [[Brinewater Bay]] on a *"rather massive, throbbing cosmic emergency,"* leaving an unconscious [[Blackjack]] in the party's care.
+
+### Session 23
+- **Reunited with the party** the morning after the raid on [[Brinewater Bay]]. Revealed he was in the process of translating the ancient [[Mysterious Book|tome]] using his **Orrery**, and shared a **Space Raccoon** friend's warning that a **mysterious hive mind had already infiltrated the planet**.
+- Gave four [[Glimmerspark Compound]] divers a **particularly aggressive introduction** before they were charmed out of their suits, then concealed his identity by disguising himself as **a giant hamster wearing a moustache and bowler hat**.
+- In the power plant, unleashed a ***Cloud of Daggers*** that reduced **two [[Glimmerspark Engineers|engineers]]** to bloodied remains.

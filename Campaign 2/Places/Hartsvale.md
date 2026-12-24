@@ -59,3 +59,6 @@ From [[Vlad]]'s campfire telling ([[Session 14]]) — Vlad himself is an exile o
 - **The city's dark history revealed in the obsidian star's vision:** after [[Lord Kholodan Ghartovich|Kholodan]] sealed his late giantess wife's corpse in the birthing suite and the [[Baba Yaga]] curse bled into Hartsvale through shared nightmares, he **established the brutal [[The White Claw|Krug Arena]] to vent the people's fury** and let the dark voices twist **[[Vraxis]]** into his scapegoat.
 - The party watched the **cursed winter thaw over Hartsvale's blood-soaked streets**, then descended into the **dungeons**, where [[X the Hamster|X]] gnawed through iron chains to rescue the concussed **[[Blackjack]]**.
 - At the **docks**, the party targeted **[[Garvin]]**'s transport convoy to escape the continent — hijacking it the next morning via X's *Disguise Self* as Gradley and driving three days away to [[Brinewater Bay]].
+
+### Session 23
+- **Suspicious shipments from Hartsvale** were among the discoveries of the party's reconnaissance of the [[Glimmerspark Compound]] in [[Brinewater Bay]]. What they contain is not stated.

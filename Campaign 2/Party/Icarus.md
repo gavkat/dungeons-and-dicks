@@ -114,3 +114,7 @@ You are **Lord Icarus Valerius Corvus III**, a flamboyant noble sorcerer on a "r
 - During the midnight Sahuagin raid on [[Brinewater Bay]], desperately attempted to rescue the unconscious [[Blackjack]]: pushed past **[[Skum]]'s relentless Counterspells** to land a ***Vortex Warp*** that briefly spirited Blackjack away, only for Blackjack's [[Shard of the Great Devourer|amulet]] to betray his whereabouts in a **brilliant flash of crimson light**.
 - Pinned down by Sahuagin and transported to the jetty; attempted a desperate escape in the form of a **Quetzalcoatlus**, only to be brought crashing down by Sahuagin spears.
 - Greeted at the far end of the jetty by the [[Sovereign Prophet]] as ***"Lord Corvis,"*** and watched as Blackjack willingly took the Prophet's hand and vanished beneath a colossal tidal wave.
+
+### Session 23
+- Questioned by [[Gearsley]] about the nature of friendship as they walked through devastated [[Brinewater Bay]]. The butler was **reminded that he was merely paid help**, and wept a tear of oil.
+- Infiltrated the **[[Glimmerspark Compound]]** with the party in a diver's suit.

@@ -26,3 +26,6 @@ The book lays out the cure for **[[The Tethered|'the Tethered' curse]]** afflict
 ### Session 21
 - Remembered by [[Rik]] during the three-day drive to [[Brinewater Bay]] and translated by [[X the Hamster|X]] at *The Codfather* as ***Anatomia Maledicti*** (also visible on the cover in the session art).
 - Confirmed [[Marisya]] suffers from **[[The Tethered|'the Tethered' curse]]** and provided the full multi-step cure ritual.
+
+### Session 23
+- [[X the Hamster|X]] revealed he was **in the process of translating the ancient tome using his Orrery**. *(The recap says only "the ancient tome," taken here to be this one. That suggests there is more in it than the cure learned in [[Session 21]].)*
