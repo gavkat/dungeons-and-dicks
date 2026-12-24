@@ -88,7 +88,7 @@
 - **What was the dragon-sized cage for?** ([[Session 23]]) — it stands **enormous and empty** in the [[Glimmerspark Compound]]'s warehouse, beside a **suspicious shipping manifest**. What it held or is meant to hold, and what is in the **suspicious shipments from [[Hartsvale]]**, are unstated. ([[Dave]] is still missing, but the recap draws no connection.)
 - **What is in the Restricted Biological Research wing?** ([[Session 23]]) — the one part of the [[Glimmerspark Compound]] the party could not bluff its way into.
 - **What is the hive mind?** ([[Session 23]]) — [[X the Hamster|X]]'s **Space Raccoon** friend warns that it has **already infiltrated the planet**. (X's home village burned to the shrieks of **Mind Flayers** in the [[Session 20]] fear-vision, but the source draws no line between them.)
-- **What else is in the ancient tome?** ([[Session 23]]) — [[X the Hamster|X]] is still **in the process of translating it** with his Orrery, though [[Session 21]] already gave up [[Marisya]]'s cure. *(Taken to be ***[[Mysterious Book|Anatomia Maledicti]]***; the recap says only "the ancient tome.")*
+- **What else is in [[Mysterious Book|Anatomia Maledicti]]?** ([[Session 23]]) — [[X the Hamster|X]] is still **in the process of translating it** with his Orrery, though [[Session 21]] already gave up [[Marisya]]'s cure.
 - **What was [[X the Hamster|X]]'s "cosmic emergency"?** ([[Session 22]]) — X departed from [[Brinewater Bay]] on a *"rather massive, throbbing cosmic emergency,"* leaving an unconscious [[Blackjack]] in the party's care. **He returned the next morning ([[Session 23]])**; what the emergency was is still unstated.
 
 ## Debts & Enemies

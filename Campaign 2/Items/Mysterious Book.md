@@ -28,4 +28,4 @@ The book lays out the cure for **[[The Tethered|'the Tethered' curse]]** afflict
 - Confirmed [[Marisya]] suffers from **[[The Tethered|'the Tethered' curse]]** and provided the full multi-step cure ritual.
 
 ### Session 23
-- [[X the Hamster|X]] revealed he was **in the process of translating the ancient tome using his Orrery**. *(The recap says only "the ancient tome," taken here to be this one. That suggests there is more in it than the cure learned in [[Session 21]].)*
+- [[X the Hamster|X]] revealed he was **in the process of translating the ancient tome using his Orrery**. Evidently there is more in it than the cure learned in [[Session 21]].

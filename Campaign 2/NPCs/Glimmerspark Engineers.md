@@ -12,6 +12,6 @@ Ordinary staff in the wrong room. Their shop talk — **declining fish populatio
 
 ### Session 23
 - Were discussing the fish and the pressure spikes when the party came in hoping to cut power to the Restricted Biological Research wing.
-- Saw through the party's deception. One **reached for the alarm** and was stopped by a ***Command***.
+- Saw through the party's deception. One **reached for the alarm** and was stopped by [[Wild Fury]]'s ***Command***.
 - **[[X the Hamster|X]]'s *Cloud of Daggers*** reduced two of them to bloodied remains.
 - The surviving junior technician **fell to his knees**, and **[[Gearsley]]** levelled a firearm at his head: ***"SIT THE FUCK DOWN!"*** His fate is unresolved.
